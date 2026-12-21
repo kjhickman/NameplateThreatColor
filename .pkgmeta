@@ -1,6 +1,7 @@
 package-as: NameplateThreatColor
 
 ignore:
+  - AGENTS.md
   - logo.jpg
   - opencode.jsonc
   - run_tests.lua
