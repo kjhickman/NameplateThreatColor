@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 16001, 16002
 ## Title: NameplateThreatColor
 ## Notes: Customize the blizzard nameplate threat colors.
 ## IconAtlas: UI-LFG-RoleIcon-Tank
